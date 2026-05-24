@@ -1,0 +1,23 @@
+App name:
+Smooth Snake Pro
+
+Short description:
+Akıcı hərəkətli, səviyyəli və premium neon üslublu klassik Snake oyunu.
+
+Full description:
+Smooth Snake Pro klassik Snake oyununu daha modern, akıcı və mobil dostu formada təqdim edir. Yılan ekranın kənarına çatanda qarşı tərəfdən çıxır, səviyyələr artdıqca oyun sahəsi çətinləşir və skor sistemi rəqabət hissi yaradır.
+
+Əsas xüsusiyyətlər:
+- Android telefonlar üçün tam ekran oyun təcrübəsi
+- Akıcı yılan hərəkəti
+- Səviyyə sistemi
+- Artan çətinlik
+- Mini map
+- Rekord skor yaddaşı
+- Touch və D-Pad idarəetməsi
+- Premium neon vizual üslub
+
+Bu oyun internet tələb etmir və şəxsi məlumat toplamır.
+
+Keywords:
+snake, casual game, arcade, neon game, offline game, yılan oyunu

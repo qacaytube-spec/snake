@@ -1,0 +1,12 @@
+From the android folder:
+
+./gradlew clean
+./gradlew assembleDebug
+./gradlew bundleRelease
+
+Windows:
+gradlew.bat clean
+gradlew.bat assembleDebug
+gradlew.bat bundleRelease
+
+Note: If Gradle wrapper is not present, open the android folder in Android Studio once; Android Studio can generate/use Gradle automatically.

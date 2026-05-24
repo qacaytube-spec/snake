@@ -1,0 +1,16 @@
+Google Play Data safety üçün tövsiyə edilən cavablar:
+
+Data collection:
+No user data collected.
+
+Data sharing:
+No data shared with third parties.
+
+Security practices:
+The app works offline and does not require account registration.
+
+Permissions:
+No internet permission is used in the included Android project.
+
+Qeyd:
+Əgər gələcəkdə reklam, leaderboard, login, analytics və ya cloud save əlavə etsən, bu cavabları yeniləmək lazımdır.
